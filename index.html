@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Varun Khanna — Senior Data Scientist &amp; AI / RAG Engineer</title>
+  <meta name="description" content="Varun Khanna is a Senior Data Scientist and AI / RAG Engineer in Adelaide, Australia. 10+ years turning enterprise data and unstructured text into production ML, NLP, and serverless LLM systems.">
+  <meta name="author" content="Varun Khanna">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://discoverdata.github.io/">
+
+  <!-- Open Graph / social preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://discoverdata.github.io/">
+  <meta property="og:title" content="Varun Khanna — Senior Data Scientist &amp; AI / RAG Engineer">
+  <meta property="og:description" content="10+ years turning complex enterprise data and unstructured text into production ML, NLP, and serverless LLM systems across government, consulting, and biotech.">
+  <meta property="og:locale" content="en_AU">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Varun Khanna — Senior Data Scientist &amp; AI / RAG Engineer">
+  <meta name="twitter:description" content="10+ years turning complex enterprise data and unstructured text into production ML, NLP, and serverless LLM systems.">
+
+  <!-- Inline SVG favicon: VK monogram on teal -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia, serif' font-size='26' font-weight='700' fill='%23f8fafc'%3EVK%3C/text%3E%3C/svg%3E">
+
+  <!-- Apply stored theme before first paint to avoid a flash -->
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("vk-theme");
+        var theme = stored === "light" || stored === "dark"
+          ? stored
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+        document.documentElement.classList.add("js");
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+        document.documentElement.classList.add("js");
+      }
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      html.js .reveal { opacity: 1; transform: none; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Sticky top navigation -->
+  <header class="site-header" id="top">
+    <div class="nav-wrap">
+      <a class="monogram" href="#top" aria-label="Varun Khanna, back to top">VK</a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#about" data-nav="about">About</a></li>
+          <li><a href="#builds" data-nav="builds">Builds</a></li>
+          <li><a href="#impact" data-nav="impact">Impact</a></li>
+          <li><a href="#experience" data-nav="experience">Experience</a></li>
+          <li><a href="#skills" data-nav="skills">Skills</a></li>
+          <li><a href="#research" data-nav="research">Research</a></li>
+          <li><a href="#contact" data-nav="contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 3v1.6M12 19.4V21M4.9 4.9l1.1 1.1M18 18l1.1 1.1M3 12h1.6M19.4 12H21M4.9 19.1 6 18M18 6l1.1-1.1"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4 7 7 0 0 0 20 14.5z"></path>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="wrap">
+        <p class="hero-pill">PhD · Adelaide, Australia · Baseline Clearance</p>
+        <h1 id="hero-name">Varun Khanna</h1>
+        <p class="hero-role">Senior Data Scientist &amp; AI / RAG Engineer</p>
+        <p class="hero-tagline">10+ years turning complex enterprise data and unstructured text into production ML, NLP, and serverless LLM systems across government, consulting, and biotech.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#builds">View Featured Builds</a>
+          <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+        </div>
+
+        <ul class="hero-links">
+          <li>
+            <a href="https://github.com/discoverdata" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.94.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.86v2.76c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/varun-khanna-68802518/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.94 8.5H3.75V20h3.19V8.5zM5.34 3.5A1.84 1.84 0 1 0 5.35 7.18 1.84 1.84 0 0 0 5.34 3.5zM20.25 20h-3.18v-5.6c0-1.34-.02-3.05-1.86-3.05-1.86 0-2.15 1.45-2.15 2.95V20H9.88V8.5h3.05v1.57h.04c.42-.8 1.46-1.65 3.01-1.65 3.22 0 3.81 2.12 3.81 4.88V20z"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="mailto:imvarun9@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5.5" width="17" height="13" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+              imvarun9@gmail.com
+            </a>
+          </li>
+        </ul>
+
+        <!-- 4-tile impact bar -->
+        <ul class="impact-bar">
+          <li>
+            <strong>10+ yrs</strong>
+            <span>Data Science, NLP &amp; AI</span>
+          </li>
+          <li>
+            <strong>~$1M / $7M</strong>
+            <span>EY Fonterra audit findings</span>
+          </li>
+          <li>
+            <strong>3 hrs → 5 min</strong>
+            <span>10k-record evaluation automation</span>
+          </li>
+          <li>
+            <strong>91 / 100</strong>
+            <span>Wet-lab validated ML predictions</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 01 / About -->
+    <section class="section" id="about" aria-labelledby="about-heading">
+      <div class="wrap about-grid">
+        <div class="reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2 id="about-heading">Enterprise data science, shipped as production AI</h2>
+          <div class="prose">
+            <p>I work at the intersection of enterprise Data Science and NLP, and production cloud AI and RAG engineering. The through-line is the same in government, consulting, and biotech: take messy structured tables and unstructured text, then leave behind a system that other people can run, test, and trust.</p>
+            <p>At the NDIA I lead production NLP and impairment pipelines. Earlier, at EY, I combined machine learning with audit analytics, including Fonterra fixed-asset work and an evaluation workflow that cut a 10,000-record review from about three hours to five minutes. At Vaxine I built sequence-screening models whose top predictions were checked in a wet-lab assay, then published as first-author research.</p>
+            <p>Alongside that enterprise work I ship serverless RAG systems. Report Desk, live on AWS Sydney, answers questions from the CBA 2025 Annual Report with page-cited grounding, automated tests, and budget guardrails. The same habits — schema checks, evaluation, and clear citations — carry from statistical pipelines into LLM applications.</p>
+          </div>
+        </div>
+
+        <aside class="card facts-card reveal" aria-labelledby="facts-heading">
+          <h3 id="facts-heading">Quick facts</h3>
+          <dl class="facts-list">
+            <div>
+              <dt>Location</dt>
+              <dd>Adelaide, South Australia</dd>
+            </div>
+            <div>
+              <dt>Work rights</dt>
+              <dd>Australian Citizen · Baseline Clearance</dd>
+            </div>
+            <div>
+              <dt>Current role</dt>
+              <dd>Senior Data Scientist, NDIA</dd>
+            </div>
+            <div>
+              <dt>Education</dt>
+              <dd>PhD, Macquarie University</dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Production ML, NLP, Serverless RAG &amp; Agentic AI</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 02 / Featured Builds -->
+    <section class="section section-alt" id="builds" aria-labelledby="builds-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 / Featured Builds</p>
+          <h2 id="builds-heading">Public Projects & Live Demos</h2>
+          <p class="section-lead">Public work across retrieval-augmented generation, causal modelling, and scientific computing.</p>
+        </div>
+
+        <!-- Filter pills: All, RAG & LLMs, Causal & ML, Scientific Computing -->
+        <div class="filter-row reveal" role="toolbar" aria-label="Filter featured builds">
+          <button class="filter-pill is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-pill" type="button" data-filter="rag" aria-pressed="false">RAG &amp; LLMs</button>
+          <button class="filter-pill" type="button" data-filter="causal" aria-pressed="false">Causal &amp; ML</button>
+          <button class="filter-pill" type="button" data-filter="science" aria-pressed="false">Scientific Computing</button>
+        </div>
+
+        <!-- Flagship: Report Desk -->
+        <article class="card flagship reveal" data-category="rag">
+          <div class="flagship-copy">
+            <div class="card-meta">
+              <span class="badge">LIVE ON AWS SYDNEY</span>
+              <span class="card-kicker">RAG &amp; LLMs</span>
+            </div>
+            <h3>Report Desk — CBA 2025 Annual Report RAG</h3>
+            <p>Serverless financial document Q&amp;A built with Python, AWS CDK, Amazon Bedrock (Titan Text Embeddings V2 &amp; Nova Lite), and S3 Vectors across 2,516 indexed chunks. Enforces strict page-cited grounding, backed by 29 automated pytest tests and AWS budget guardrails.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>AWS CDK</li>
+              <li>Amazon Bedrock</li>
+              <li>S3 Vectors</li>
+              <li>Lambda</li>
+              <li>API Gateway</li>
+              <li>CloudFront</li>
+              <li>29 pytest tests</li>
+            </ul>
+            <a class="btn btn-primary" href="https://d1c4nl923z2pw4.cloudfront.net/" target="_blank" rel="noopener noreferrer">Live Demo</a>
+          </div>
+
+          <!-- Horizontal architecture flow — CSS only, no placeholder images -->
+          <div class="pipeline" aria-label="Report Desk architecture flow">
+            <p class="pipeline-label">Architecture flow</p>
+            <ol class="pipeline-steps">
+              <li><span>01</span> CBA 2025 PDF</li>
+              <li><span>02</span> 2,516 Chunks</li>
+              <li><span>03</span> Titan V2 Embeddings</li>
+              <li><span>04</span> S3 Vectors</li>
+              <li><span>05</span> Nova Lite</li>
+              <li><span>06</span> Page-Cited Answer</li>
+            </ol>
+          </div>
+        </article>
+
+        <div class="build-grid">
+          <article class="card reveal" data-category="causal">
+            <p class="card-kicker">Causal &amp; ML</p>
+            <h3>Bank Causal Uplift Pipeline</h3>
+            <p>End-to-end causal uplift modelling pipeline engineered with modular <code>src/</code> code, automated <code>tests/</code>, CLI runner (<code>run_pipeline.py</code>), and reproducible <code>Makefile</code> execution for targeting incremental campaign lift.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Causal Inference</li>
+              <li>Uplift Modelling</li>
+              <li>pytest</li>
+              <li>Makefile</li>
+            </ul>
+          </article>
+
+          <article class="card reveal" data-category="rag">
+            <p class="card-kicker">RAG &amp; LLMs</p>
+            <h3>Agentic AI &amp; LlamaIndex Workflows</h3>
+            <p>Hands-on agentic and RAG applications using Google ADK (Gemini custom tools and Vertex AI Agent Engine exploration), CrewAI multi-agent workflows, and local LlamaIndex RAG pipelines.</p>
+            <ul class="tag-list">
+              <li>Google ADK</li>
+              <li>Gemini</li>
+              <li>CrewAI</li>
+              <li>LlamaIndex</li>
+              <li>Python</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/discoverdata/llamaIndex-introduction" target="_blank" rel="noopener noreferrer">LlamaIndex Repo</a>
+              <a href="https://github.com/discoverdata/travel_app" target="_blank" rel="noopener noreferrer">Travel App</a>
+            </div>
+          </article>
+
+          <article class="card reveal" data-category="science">
+            <p class="card-kicker">Scientific Computing</p>
+            <h3>parallel-PLANTS</h3>
+            <p>Open-source parallelised molecular docking workflow with 15 GitHub stars and a citable DOI, streamlining high-throughput virtual screening pipelines.</p>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>Cheminformatics</li>
+              <li>Parallel Computing</li>
+              <li>15 Stars</li>
+              <li>DOI</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/discoverdata/parallel-PLANTS" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Enterprise Impact -->
+    <section class="section" id="impact" aria-labelledby="impact-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">03 / Enterprise Impact</p>
+          <h2 id="impact-heading">Work delivered inside organisations</h2>
+          <p class="section-lead">Three case studies from proprietary programmes in government, consulting, and biotech.</p>
+        </div>
+
+        <div class="impact-grid">
+          <article class="card reveal">
+            <p class="card-kicker">NDIA · 2024–Present</p>
+            <h3>Production NLP &amp; Impairment Pipelines</h3>
+            <p>Led design and build of an end-to-end NLP pipeline predicting WHODAS disability-assessment outcomes; contributed to the Notice of Impairment (NOI) classification engine with Pandera schema-validated data pipelines and disability-whitelist checks; led a statistical analysis of 2,266 participants across 56 disability groups using one-sample proportion Z-tests and sensitivity analysis.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-kicker">EY · 2019–2022</p>
+            <h3>Fonterra Fixed-Asset Audit &amp; SALHN</h3>
+            <p>Identified ~$1M in potentially misclassified tax categories and $7M in assets with inadequate descriptions for Fonterra; engineered an automated evaluation workflow that cut 10,000-record review time from ~3 hours to 5 minutes; delivered analytics across concurrent client engagements including SALHN.</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-kicker">Vaxine &amp; Flinders · 2016–2019, 2024</p>
+            <h3>ML Drug Discovery &amp; Wet-Lab Validation</h3>
+            <p>Developed a weighted consensus model and 20-model Random Forest ensemble screening millions of oligonucleotide sequences; 91 of the top 100 predicted candidates validated with high activity in a wet-lab mTLR9 reporter cell assay (first-author <em>BMC Molecular and Cell Biology</em>, 2019); later built an automated computational drug-discovery workflow at Flinders University.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Experience -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">04 / Experience</p>
+          <h2 id="experience-heading">A decade across science, consulting, and government</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="reveal">
+            <p class="timeline-date">Jun 2024 – Present</p>
+            <div class="card timeline-card">
+              <h3>Senior Data Scientist — NDIA</h3>
+              <p>AWS SageMaker, Posit Workbench, Python, NLP, Pandera, Statistical Analysis</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <p class="timeline-date">Jan 2024 – Jun 2024</p>
+            <div class="card timeline-card">
+              <h3>Computational Researcher — Flinders University</h3>
+              <p>Automated drug-discovery workflow integrating molecular preparation, filtering, and similarity-screening tools</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <div class="card timeline-card">
+              <h3>Data Engineer &amp; Analyst — Study Link Connect</h3>
+              <p>Integrated 40+ tables across student applications, agencies, and universities using Snowflake, Python, dbt, and Airbyte; benchmarked institution turnaround times and bottlenecks</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <p class="timeline-date">2019 – 2022</p>
+            <div class="card timeline-card">
+              <h3>Senior Consultant &amp; Data Scientist — EY</h3>
+              <p>Fonterra fixed-asset ML &amp; automation; SALHN analytics</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <p class="timeline-date">2016 – 2019</p>
+            <div class="card timeline-card">
+              <h3>Data Scientist / Bioinformatics — Vaxine</h3>
+              <p>ML sequence screening, consensus modelling, published first-author research</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <p class="timeline-date">2013 – 2016</p>
+            <div class="card timeline-card">
+              <h3>Assistant Professor of Bioinformatics — Ahmedabad University</h3>
+              <p>Mentored 7 postgraduate students; ran statistics workshops</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 05 / Skills -->
+    <section class="section" id="skills" aria-labelledby="skills-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">05 / Skills</p>
+          <h2 id="skills-heading">Tools used in production and research</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card reveal">
+            <h3>LLMs, RAG &amp; Agentic AI</h3>
+            <ul class="tag-list">
+              <li>Amazon Bedrock</li>
+              <li>S3 Vectors</li>
+              <li>LlamaIndex</li>
+              <li>Google ADK</li>
+              <li>CrewAI</li>
+              <li>Grounding &amp; Evaluation</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>ML, NLP &amp; Statistics</h3>
+            <ul class="tag-list">
+              <li>Python</li>
+              <li>R</li>
+              <li>scikit-learn</li>
+              <li>NLP Pipelines</li>
+              <li>Causal Uplift</li>
+              <li>Hypothesis Testing</li>
+              <li>Pandera</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Cloud &amp; Data Engineering</h3>
+            <ul class="tag-list">
+              <li>AWS (CDK, Lambda, API Gateway, CloudFront, SageMaker)</li>
+              <li>Posit Workbench</li>
+              <li>Snowflake</li>
+              <li>dbt</li>
+              <li>Airbyte</li>
+              <li>SQL</li>
+              <li>Git &amp; CI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Research & Education -->
+    <section class="section section-alt" id="research" aria-labelledby="research-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="section-kicker">06 / Research &amp; Education</p>
+          <h2 id="research-heading">Research &amp; Education</h2>
+        </div>
+
+        <div class="research-grid">
+          <article class="card reveal">
+            <p class="card-kicker">Education</p>
+            <h3>PhD in Applied Data Science in Chemistry</h3>
+            <p>Macquarie University</p>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-kicker">First-author publication</p>
+            <h3>Prediction of novel mouse TLR9 agonists using a random forest approach</h3>
+            <p>Varun Khanna, Lei Li, Johnson Fung, Shoba Ranganathan, Nikolai Petrovsky. <em>BMC Molecular and Cell Biology</em> (2019), 20(Suppl 2):56.</p>
+            <p class="research-metrics">80.0% avg / 87.0% max balanced accuracy · 91/100 wet-lab validated</p>
+            <div class="card-links">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6924143/" target="_blank" rel="noopener noreferrer">Read on PMC</a>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-kicker">Open-source citation</p>
+            <h3>parallel-PLANTS</h3>
+            <p>15 GitHub stars, citable DOI. Parallelised molecular docking for high-throughput virtual screening.</p>
+            <div class="card-links">
+              <a href="https://github.com/discoverdata/parallel-PLANTS" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact panel -->
+    <section class="section" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <div class="contact-panel reveal">
+          <p class="section-kicker">Contact</p>
+          <h2 id="contact-heading">Let’s talk about production ML, NLP, or RAG</h2>
+          <p>Based in Adelaide. Open to conversations about senior data science, serverless LLM systems, and applied research.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:imvarun9@gmail.com">Email imvarun9@gmail.com</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/varun-khanna-68802518/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-secondary" href="https://github.com/discoverdata" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Varun Khanna · Adelaide, Australia · Last updated December 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
